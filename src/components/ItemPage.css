@@ -1,0 +1,26 @@
+/* ItemPage.css */
+.item-page {
+  display: flex;
+  flex-wrap: wrap; /* Для мобільних */
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.item-image {
+  flex: 1; /* Займає 1 частину */
+  min-width: 300px; /* Мінімальна ширина */
+  max-width: 600px; /* Максимальна ширина */
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.item-info {
+  flex: 1; /* Займає 1 частину */
+  min-width: 300px;
+}
+
+.item-info h1 {
+  margin-top: 0;
+}

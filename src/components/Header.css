@@ -1,0 +1,18 @@
+.header {
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  padding: 20px 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #e67e22;
+  text-decoration: none;
+}
